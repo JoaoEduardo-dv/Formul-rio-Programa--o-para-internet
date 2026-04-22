@@ -1,0 +1,94 @@
+body{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(190, 190, 190);
+    font-family: Arial;
+}
+
+form{
+    padding: 50px;
+    border-radius: 30px;
+    background-color: #fff;
+    box-shadow: #787878 8px 8px 8px;
+    border-top: 40px #000 solid;
+    margin: 50px;
+}
+
+fieldset{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.opcoesSexo{
+    display: flex;
+    flex-direction: row;
+}
+
+label, h2{
+    font: 15pt black times;
+    font-weight: 1000;
+}
+
+p{
+    font-weight: 100;
+}
+
+h2{
+    margin-bottom: -1px;
+}
+
+.sexo{
+    margin-right: 10px;
+    display: flex;
+    flex-direction: row;
+}
+
+.consultaCep{
+    width: 45px;
+    margin-left: 10px;
+}
+
+.button{
+    width: 100px;
+    height: 30px;
+    border-radius: 15px;
+    font-size: 12pt;
+    color: #fff;
+    border: none;
+    background-color: blue;
+    margin-bottom: 5px;
+    box-shadow: #2e2e2e 3px 3px 3px;
+    transition: 0.1s;
+}
+
+.button:hover{
+    width: 105px;
+    height: 32px;
+    border-radius: 16px;
+}
+
+.caixa{
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+}
+
+.area{
+    height: 30px;
+    width: 100%;
+    border-radius: 5px;
+    border: 1px #000 solid;
+    font-size: 12pt;
+}
+
+.labelSexo{
+    margin-bottom: -15px;
+}

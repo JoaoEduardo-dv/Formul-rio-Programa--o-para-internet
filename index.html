@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <form action="https://jsonplaceholder.typicode.com/posts" method="post">
+        <fieldset>
+            <legend><h1>Informações Pessoais</h1></legend>
+
+            <div class="caixa">
+                <label for="nome">Nome</label>
+                <input class="area" type="text" name="nome" placeholder="Nome completo..." required><br>
+            </div>
+
+            <div class="caixa">
+                <label for="idade">Idade</label>
+                <input class="area" type="number" name="idade" min="1" placeholder="idade..." required><br>
+            </div>
+
+            <div class="caixa">
+                <label for="sexo" class="labelSexo">Sexo</label>
+                <div class="opcoesSexo">
+                    <input class="sexo" type="radio" name="sexo" value="masculino" id="masculino"><p>Masculino</p>
+                    <input class="sexo" type="radio" name="sexo" value="feminino" id="feminino"><p>Feminino</p>
+                    <input class="sexo" type="radio" name="sexo" value="outro" id="outro"><p>Outro</p>
+                </div>
+            </div>
+        </fieldset><br>
+        <fieldset>
+            <legend><h1>Comunicação</h1></legend>
+            <div class="caixa">
+                <label for="email">E-mail</label>
+                <input class="area" type="email" name="email" placeholder="123@gmail.com" required><br>
+            </div>
+
+            <div class="caixa">
+                <label for="telefone">Telefone</label>
+                <input class="area" type="tel" name="telefone" placeholder="Formato: (99) 99999-9999" required>
+            </div>
+        </fieldset><br>
+
+        <fieldset>
+            <legend><h1>Endereço</h1></legend>
+            <div class="caixa">
+                <label for="estado" >Estado</label>
+                <select class="area" name="estado" name="estado" required>
+                    <option value="AC">AC</option>
+                    <option value="AP">AP</option>
+                    <option value="AM">AM</option>
+                    <option value="PA">PA</option>
+                    <option value="RO">RO</option>
+                    <option value="RR">RR</option>
+                    <option value="TO">TO</option>
+                    <option value="AL">AL</option>
+                    <option value="BA">BA</option>
+                    <option value="CE">CE</option>
+                    <option value="MA">MA</option>
+                    <option value="PB">PB</option>
+                    <option value="PE">PE</option>
+                    <option value="PI">PI</option>
+                    <option value="RN">RN</option>
+                    <option value="SE">SE</option>
+                    <option value="DF">DF</option>
+                    <option value="GO">GO</option>
+                    <option value="MS">MS</option>
+                    <option value="MT">MT</option>
+                    <option value="ES">ES</option>
+                    <option value="MG">MG</option>
+                    <option value="RJ">RJ</option>
+                    <option value="SP">SP</option>
+                    <option value="PR">PR</option>
+                    <option value="RS">RS</option>
+                    <option value="SC">SC</option>
+                </select><br>
+            </div>
+
+            <div class="caixa">
+                <label for="cidade">Cidade</label>
+                <input class="area" type="text" name="cidade" placeholder="Cidade" required><br>
+            </div>
+
+            <div class="caixa">
+                <div><label for="cep">CEP</label><input type="image" src="img/correios.webp" class="consultaCep" onclick="verificarCep()"></div>
+                <input class="area" type="text" name="cep" placeholder="Formato: 99999-999" required><br>
+            </div>
+
+            <div class="caixa">
+                <label for="endereço">Endereço</label>
+                <input class="area" type="text" name="endereço" placeholder="Ex.: Rua São Francisco" required><br>
+            </div>
+
+            <div class="caixa">
+                <label for="casa">Número</label>
+                <input class="area" type="text" name="casa" placeholder="Ex.: 999"><br>
+            </div>
+
+            <div class="caixa">
+                <label for="adicionais">Informações adicionais</label>
+                <textarea class="area areatext" name="adicionais" name="adicionais" placeholder="Ex.: Bloco A, apartamento 25..."></textarea>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend><h1>Interesses</h1></legend>
+            <div class="caixa">
+                <label aria-required="true" for="interesses">Selecione seus interesses: </label>
+                <div><input type="checkbox" name="interesses" value="promoções">Promoções</div>
+                <div><input type="checkbox" name="interesses" value="cupons">Cupons</div>
+                <div><input type="checkbox" name="interesses" value="ofertas do dia">Ofertas do dia</div>
+                <div><input type="checkbox" name="interesses" value="Descontos">Descontos</div><br>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend><h1>Finalizar</h1></legend>
+            <div class="caixa">
+                <label for="senha">Crie uma senha</label>
+                <input class="area" type="password" name="senha" placeholder="Crie uma senha" required><br>
+            </div>
+
+            <div class="caixa">
+                <label for="verificar">Verifique sua senha</label>
+                <input class="area" type="password" name="verificar" placeholder="Escreva ezatamente igual" required><br>
+            </div>
+
+            <input type="reset" value="Limpar" class="button">
+            <input type="submit" class="button">
+        </fieldset>
+    </form>
+    <script>
+        function verificarCep() {
+            window.location.href = "https://buscacepinter.correios.com.br/app/endereco/index.php?t";
+            window.SubmitEvent = "none";
+            document.querySelector('input[type="image"]').addEventListener('click', function(event) {
+                event.preventDefault();
+            });
+        }
+    </script>
+</body>
+
+</html>
